@@ -15,7 +15,7 @@
 - 🎓 M.S. student in **Software Engineering at Southeast University** ([QS World University Rankings 2026: #392](https://www.topuniversities.com/universities/southeast-university)), previously B.Eng. in **Computer Science at Hohai University** ([QS World University Rankings 2026: #1001–1200](https://www.topuniversities.com/universities/hohai-university)).
 - 🧠 My work focuses on **Agent Memory**, **Agent Systems**, and **Learning under Imperfect Data**.
 - 📄 Research interests include **long-tail learning, partial-label learning, noisy supervision, and robust machine learning**.
-- 🛠️ Contributor to open-source AI projects including **QwenPaw, ms-swift, LanceDB, Docling, Feast**, and more.
+- 🛠️ Contributor to open-source AI projects including **AgentScope, QwenPaw, ms-swift, LanceDB, Docling, Feast**, and more.
 - 🚀 I enjoy building across **research, engineering, and real-world deployment**.
 - 🤝 Open to collaboration on **Agent, LLM, recommendation, and ML systems**.
 - 📫 Reach me at: **[yaodong.shen@seu.edu.cn](mailto:yaodong.shen@seu.edu.cn)**
@@ -38,7 +38,7 @@ Model paradigms will continue to change, but a solid foundation in **Machine Lea
 
 | Layer | What I work on | Connected open-source projects |
 | --- | --- | --- |
-| **Agent Systems** | Agent building, multi-agent collaboration, real-time multimodal interaction | [QwenPaw](https://github.com/agentscope-ai/QwenPaw) · [LiveKit Agents](https://github.com/livekit/agents) · [agentUniverse](https://github.com/agentuniverse-ai/agentUniverse) |
+| **Agent Systems** | Agent building, multi-agent collaboration, real-time multimodal interaction | [AgentScope](https://github.com/agentscope-ai/agentscope) · [QwenPaw](https://github.com/agentscope-ai/QwenPaw) · [LiveKit Agents](https://github.com/livekit/agents) · [agentUniverse](https://github.com/agentuniverse-ai/agentUniverse) |
 | **Memory & Retrieval** | RAG orchestration, local-first memory, document understanding and retrieval | [Haystack](https://github.com/deepset-ai/haystack) · [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) · [Basic Memory](https://github.com/basicmachines-co/basic-memory) · [LanceDB](https://github.com/lancedb/lancedb) · [Docling](https://github.com/docling-project/docling) |
 | **Learning & Evaluation** | Partial-label learning, long-tail robustness, model training and evaluation | [ms-swift](https://github.com/modelscope/ms-swift) · [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) |
 | **ML Systems Foundation** | Reusable data and feature infrastructure | [Feast](https://github.com/feast-dev/feast) |
@@ -56,6 +56,7 @@ Every entry below links to a merged pull request. I keep the scope broad deliber
 
 | Project | Contribution area | Merged PR |
 | --- | --- | --- |
+| [AgentScope](https://github.com/agentscope-ai/agentscope) | Agent pipeline orchestration and verifier context management | [#2544](https://github.com/agentscope-ai/agentscope/pull/2544) |
 | [Docling](https://github.com/docling-project/docling) | Document parsing and structured conversion | [#3954](https://github.com/docling-project/docling/pull/3954) |
 | [QwenPaw](https://github.com/agentscope-ai/QwenPaw) | Personal AI agent and extensible skills | [#6502](https://github.com/agentscope-ai/QwenPaw/pull/6502) |
 | [Haystack](https://github.com/deepset-ai/haystack) | LLM-agent and RAG orchestration | [#12218](https://github.com/deepset-ai/haystack/pull/12218) |

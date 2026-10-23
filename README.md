@@ -47,7 +47,7 @@ Model paradigms will continue to change, but a solid foundation in **Machine Lea
 
 | Work | Focus | Current status |
 | --- | --- | --- |
-| **AdapMatch** | Adaptive bias decoupling for semi-supervised partial-label learning under unknown class distributions | Accept · NeurIPS 2026 · Student first author |
+| **AdapMatch** | Adaptive bias decoupling for semi-supervised partial-label learning under unknown class distributions | Accepted · NeurIPS 2026 · Student first author |
 | **Three Stones, One Bird** | Generalization-error-bound-guided noisy partial-label learning | Under review · TPAMI 2026 · Student first author |
 
 ## Selected Open-Source Contributions

@@ -1,7 +1,8 @@
 # Yaodong Shen
 
 **ML Researcher · Agent Systems Builder · AI × Hardware Founder**  
-M.S. in Software Engineering, Southeast University · B.Eng. in CS, Hohai University · [yaodong.shen@seu.edu.cn](mailto:yaodong.shen@seu.edu.cn)
+M.S. in Software Engineering, Southeast University · B.Eng. in CS, Hohai University  
+🌐 [yaodong-shen.github.io](https://yaodong-shen.github.io/) · ✉️ [yaodong.shen@seu.edu.cn](mailto:yaodong.shen@seu.edu.cn)
 
 ---
 
